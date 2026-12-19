@@ -1,0 +1,7 @@
+repository = "ch55secake/weather-cli"
+
+[artifacts]
+github_digests = true
+
+[artifacts.files]
+wheel = "weathercli-{version}-py3-none-any.whl"
